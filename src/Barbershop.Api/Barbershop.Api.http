@@ -1,0 +1,64 @@
+@Barbershop.Api_HostAddress = http://localhost:8080
+@accessToken = replace_me
+@refreshToken = replace_me
+
+POST {{Barbershop.Api_HostAddress}}/api/auth/register
+Content-Type: application/json
+
+{
+  "fullName": "Joao Cliente",
+  "email": "joao@example.com",
+  "password": "Cliente@123",
+  "phoneNumber": "11999998888"
+}
+
+###
+
+POST {{Barbershop.Api_HostAddress}}/api/auth/login
+Content-Type: application/json
+
+{
+  "email": "admin@barbershop.local",
+  "password": "Admin@123"
+}
+
+###
+
+POST {{Barbershop.Api_HostAddress}}/api/auth/refresh
+Content-Type: application/json
+
+{
+  "refreshToken": "{{refreshToken}}"
+}
+
+###
+
+GET {{Barbershop.Api_HostAddress}}/api/services?page=1&pageSize=10&activeOnly=true
+Accept: application/json
+
+###
+
+GET {{Barbershop.Api_HostAddress}}/api/availability?date=2026-03-03&serviceId=11111111-1111-1111-1111-111111111111
+Authorization: Bearer {{accessToken}}
+
+###
+
+POST {{Barbershop.Api_HostAddress}}/api/appointments
+Authorization: Bearer {{accessToken}}
+Content-Type: application/json
+
+{
+  "barberId": null,
+  "date": "2026-03-03",
+  "startTime": "10:00:00",
+  "serviceId": "11111111-1111-1111-1111-111111111111",
+  "comboId": null,
+  "couponCode": null,
+  "notes": "Primeiro atendimento",
+  "addToWaitlistIfUnavailable": true
+}
+
+###
+
+GET {{Barbershop.Api_HostAddress}}/api/reports/dashboard?from=2026-03-01&to=2026-03-31
+Authorization: Bearer {{accessToken}}

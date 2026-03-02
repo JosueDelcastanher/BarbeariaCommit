@@ -1,0 +1,11 @@
+C:\Aplicativos\Barbearia\src\Barbershop.Domain\bin\Debug\net8.0\Barbershop.Domain.deps.json
+C:\Aplicativos\Barbearia\src\Barbershop.Domain\bin\Debug\net8.0\Barbershop.Domain.dll
+C:\Aplicativos\Barbearia\src\Barbershop.Domain\bin\Debug\net8.0\Barbershop.Domain.pdb
+C:\Aplicativos\Barbearia\src\Barbershop.Domain\obj\Debug\net8.0\Barbershop.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Aplicativos\Barbearia\src\Barbershop.Domain\obj\Debug\net8.0\Barbershop.Domain.AssemblyInfoInputs.cache
+C:\Aplicativos\Barbearia\src\Barbershop.Domain\obj\Debug\net8.0\Barbershop.Domain.AssemblyInfo.cs
+C:\Aplicativos\Barbearia\src\Barbershop.Domain\obj\Debug\net8.0\Barbershop.Domain.csproj.CoreCompileInputs.cache
+C:\Aplicativos\Barbearia\src\Barbershop.Domain\obj\Debug\net8.0\Barbershop.Domain.dll
+C:\Aplicativos\Barbearia\src\Barbershop.Domain\obj\Debug\net8.0\refint\Barbershop.Domain.dll
+C:\Aplicativos\Barbearia\src\Barbershop.Domain\obj\Debug\net8.0\Barbershop.Domain.pdb
+C:\Aplicativos\Barbearia\src\Barbershop.Domain\obj\Debug\net8.0\ref\Barbershop.Domain.dll

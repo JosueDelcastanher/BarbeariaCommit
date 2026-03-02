@@ -1,0 +1,32 @@
+version: "3.9"
+
+services:
+  db:
+    image: postgres:16-alpine
+    container_name: barbershop-db
+    environment:
+      POSTGRES_DB: barbershopdb
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres-data:/var/lib/postgresql/data
+
+  api:
+    build:
+      context: .
+      dockerfile: src/Barbershop.Api/Dockerfile
+    container_name: barbershop-api
+    depends_on:
+      - db
+    environment:
+      ASPNETCORE_ENVIRONMENT: Development
+      ASPNETCORE_URLS: http://+:8080
+      ConnectionStrings__DefaultConnection: Host=db;Port=5432;Database=barbershopdb;Username=postgres;Password=postgres
+      Jwt__SecretKey: barbershop-super-secret-key-change-before-production-2026
+    ports:
+      - "8080:8080"
+
+volumes:
+  postgres-data:

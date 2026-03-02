@@ -1,0 +1,165 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Aplicativos\\Barbearia\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{154DAED2-A61D-4B60-B8C6-7DDF5E887F3D}|src\\Barbershop.Api\\Barbershop.Api.csproj|c:\\aplicativos\\barbearia\\src\\barbershop.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{154DAED2-A61D-4B60-B8C6-7DDF5E887F3D}|src\\Barbershop.Api\\Barbershop.Api.csproj|solutionrelative:src\\barbershop.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{154DAED2-A61D-4B60-B8C6-7DDF5E887F3D}|src\\Barbershop.Api\\Barbershop.Api.csproj|c:\\aplicativos\\barbearia\\src\\barbershop.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{154DAED2-A61D-4B60-B8C6-7DDF5E887F3D}|src\\Barbershop.Api\\Barbershop.Api.csproj|solutionrelative:src\\barbershop.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{154DAED2-A61D-4B60-B8C6-7DDF5E887F3D}|src\\Barbershop.Api\\Barbershop.Api.csproj|c:\\aplicativos\\barbearia\\src\\barbershop.api\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{154DAED2-A61D-4B60-B8C6-7DDF5E887F3D}|src\\Barbershop.Api\\Barbershop.Api.csproj|solutionrelative:src\\barbershop.api\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{154DAED2-A61D-4B60-B8C6-7DDF5E887F3D}|src\\Barbershop.Api\\Barbershop.Api.csproj|c:\\aplicativos\\barbearia\\src\\barbershop.api\\barbershop.api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{154DAED2-A61D-4B60-B8C6-7DDF5E887F3D}|src\\Barbershop.Api\\Barbershop.Api.csproj|solutionrelative:src\\barbershop.api\\barbershop.api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6FA23E9-DFC6-4AC6-BE1F-82F3F10C8D6D}|src\\Barbershop.Infrastructure\\Barbershop.Infrastructure.csproj|c:\\aplicativos\\barbearia\\src\\barbershop.infrastructure\\persistence\\barbershopdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6FA23E9-DFC6-4AC6-BE1F-82F3F10C8D6D}|src\\Barbershop.Infrastructure\\Barbershop.Infrastructure.csproj|solutionrelative:src\\barbershop.infrastructure\\persistence\\barbershopdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{154DAED2-A61D-4B60-B8C6-7DDF5E887F3D}|src\\Barbershop.Api\\Barbershop.Api.csproj|c:\\aplicativos\\barbearia\\src\\barbershop.api\\barbershop.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{154DAED2-A61D-4B60-B8C6-7DDF5E887F3D}|src\\Barbershop.Api\\Barbershop.Api.csproj|solutionrelative:src\\barbershop.api\\barbershop.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{154DAED2-A61D-4B60-B8C6-7DDF5E887F3D}|src\\Barbershop.Api\\Barbershop.Api.csproj|c:\\aplicativos\\barbearia\\src\\barbershop.api\\controllers\\barberscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{154DAED2-A61D-4B60-B8C6-7DDF5E887F3D}|src\\Barbershop.Api\\Barbershop.Api.csproj|solutionrelative:src\\barbershop.api\\controllers\\barberscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19D3EBC3-7775-4933-B6DB-3F3CB8585636}|src\\Barbershop.Domain\\Barbershop.Domain.csproj|c:\\aplicativos\\barbearia\\src\\barbershop.domain\\enums\\domainenums.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{19D3EBC3-7775-4933-B6DB-3F3CB8585636}|src\\Barbershop.Domain\\Barbershop.Domain.csproj|solutionrelative:src\\barbershop.domain\\enums\\domainenums.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19D3EBC3-7775-4933-B6DB-3F3CB8585636}|src\\Barbershop.Domain\\Barbershop.Domain.csproj|c:\\aplicativos\\barbearia\\src\\barbershop.domain\\common\\entitybase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{19D3EBC3-7775-4933-B6DB-3F3CB8585636}|src\\Barbershop.Domain\\Barbershop.Domain.csproj|solutionrelative:src\\barbershop.domain\\common\\entitybase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Aplicativos\\Barbearia\\src\\Barbershop.Api\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "src\\Barbershop.Api\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Aplicativos\\Barbearia\\src\\Barbershop.Api\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "src\\Barbershop.Api\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwCMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T18:28:57.304Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Aplicativos\\Barbearia\\src\\Barbershop.Api\\Program.cs",
+              "RelativeDocumentMoniker": "src\\Barbershop.Api\\Program.cs",
+              "ToolTip": "C:\\Aplicativos\\Barbearia\\src\\Barbershop.Api\\Program.cs",
+              "RelativeToolTip": "src\\Barbershop.Api\\Program.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAAAEsAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T16:23:29.346Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Dockerfile",
+              "DocumentMoniker": "C:\\Aplicativos\\Barbearia\\src\\Barbershop.Api\\Dockerfile",
+              "RelativeDocumentMoniker": "src\\Barbershop.Api\\Dockerfile",
+              "ToolTip": "C:\\Aplicativos\\Barbearia\\src\\Barbershop.Api\\Dockerfile",
+              "RelativeToolTip": "src\\Barbershop.Api\\Dockerfile",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-02-28T16:23:24.86Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Barbershop.Api.http",
+              "DocumentMoniker": "C:\\Aplicativos\\Barbearia\\src\\Barbershop.Api\\Barbershop.Api.http",
+              "RelativeDocumentMoniker": "src\\Barbershop.Api\\Barbershop.Api.http",
+              "ToolTip": "C:\\Aplicativos\\Barbearia\\src\\Barbershop.Api\\Barbershop.Api.http",
+              "RelativeToolTip": "src\\Barbershop.Api\\Barbershop.Api.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2026-02-28T16:23:06.311Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BarbershopDbContext.cs",
+              "DocumentMoniker": "C:\\Aplicativos\\Barbearia\\src\\Barbershop.Infrastructure\\Persistence\\BarbershopDbContext.cs",
+              "RelativeDocumentMoniker": "src\\Barbershop.Infrastructure\\Persistence\\BarbershopDbContext.cs",
+              "ToolTip": "C:\\Aplicativos\\Barbearia\\src\\Barbershop.Infrastructure\\Persistence\\BarbershopDbContext.cs",
+              "RelativeToolTip": "src\\Barbershop.Infrastructure\\Persistence\\BarbershopDbContext.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAABIAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T16:22:51.079Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Barbershop.Api.csproj",
+              "DocumentMoniker": "C:\\Aplicativos\\Barbearia\\src\\Barbershop.Api\\Barbershop.Api.csproj",
+              "RelativeDocumentMoniker": "src\\Barbershop.Api\\Barbershop.Api.csproj",
+              "ToolTip": "C:\\Aplicativos\\Barbearia\\src\\Barbershop.Api\\Barbershop.Api.csproj",
+              "RelativeToolTip": "src\\Barbershop.Api\\Barbershop.Api.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-28T15:44:41.854Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "BarbersController.cs",
+              "DocumentMoniker": "C:\\Aplicativos\\Barbearia\\src\\Barbershop.Api\\Controllers\\BarbersController.cs",
+              "RelativeDocumentMoniker": "src\\Barbershop.Api\\Controllers\\BarbersController.cs",
+              "ToolTip": "C:\\Aplicativos\\Barbearia\\src\\Barbershop.Api\\Controllers\\BarbersController.cs",
+              "RelativeToolTip": "src\\Barbershop.Api\\Controllers\\BarbersController.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T15:43:45.32Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DomainEnums.cs",
+              "DocumentMoniker": "C:\\Aplicativos\\Barbearia\\src\\Barbershop.Domain\\Enums\\DomainEnums.cs",
+              "RelativeDocumentMoniker": "src\\Barbershop.Domain\\Enums\\DomainEnums.cs",
+              "ToolTip": "C:\\Aplicativos\\Barbearia\\src\\Barbershop.Domain\\Enums\\DomainEnums.cs",
+              "RelativeToolTip": "src\\Barbershop.Domain\\Enums\\DomainEnums.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAowAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T15:43:25.868Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "EntityBase.cs",
+              "DocumentMoniker": "C:\\Aplicativos\\Barbearia\\src\\Barbershop.Domain\\Common\\EntityBase.cs",
+              "RelativeDocumentMoniker": "src\\Barbershop.Domain\\Common\\EntityBase.cs",
+              "ToolTip": "C:\\Aplicativos\\Barbearia\\src\\Barbershop.Domain\\Common\\EntityBase.cs",
+              "RelativeToolTip": "src\\Barbershop.Domain\\Common\\EntityBase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T15:43:18.631Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

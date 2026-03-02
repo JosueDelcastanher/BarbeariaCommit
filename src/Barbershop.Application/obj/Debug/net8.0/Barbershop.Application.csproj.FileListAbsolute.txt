@@ -1,0 +1,15 @@
+C:\Aplicativos\Barbearia\src\Barbershop.Application\obj\Debug\net8.0\Barbershop.Application.csproj.AssemblyReference.cache
+C:\Aplicativos\Barbearia\src\Barbershop.Application\obj\Debug\net8.0\Barbershop.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Aplicativos\Barbearia\src\Barbershop.Application\obj\Debug\net8.0\Barbershop.Application.AssemblyInfoInputs.cache
+C:\Aplicativos\Barbearia\src\Barbershop.Application\obj\Debug\net8.0\Barbershop.Application.AssemblyInfo.cs
+C:\Aplicativos\Barbearia\src\Barbershop.Application\obj\Debug\net8.0\Barbershop.Application.csproj.CoreCompileInputs.cache
+C:\Aplicativos\Barbearia\src\Barbershop.Application\bin\Debug\net8.0\Barbershop.Application.deps.json
+C:\Aplicativos\Barbearia\src\Barbershop.Application\bin\Debug\net8.0\Barbershop.Application.dll
+C:\Aplicativos\Barbearia\src\Barbershop.Application\bin\Debug\net8.0\Barbershop.Application.pdb
+C:\Aplicativos\Barbearia\src\Barbershop.Application\bin\Debug\net8.0\Barbershop.Domain.dll
+C:\Aplicativos\Barbearia\src\Barbershop.Application\bin\Debug\net8.0\Barbershop.Domain.pdb
+C:\Aplicativos\Barbearia\src\Barbershop.Application\obj\Debug\net8.0\Barbersh.3AF4AD6A.Up2Date
+C:\Aplicativos\Barbearia\src\Barbershop.Application\obj\Debug\net8.0\Barbershop.Application.dll
+C:\Aplicativos\Barbearia\src\Barbershop.Application\obj\Debug\net8.0\refint\Barbershop.Application.dll
+C:\Aplicativos\Barbearia\src\Barbershop.Application\obj\Debug\net8.0\Barbershop.Application.pdb
+C:\Aplicativos\Barbearia\src\Barbershop.Application\obj\Debug\net8.0\ref\Barbershop.Application.dll
